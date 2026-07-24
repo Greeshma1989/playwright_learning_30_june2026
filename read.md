@@ -69,3 +69,9 @@ node Chapter_08_Userinputs/31_fileinput.js < input.txt
 ## Requirements
 
 - Node.js version: recommend Node.js 14 or newer (current LTS or later).
+
+## Current workspace note
+
+- This repository is being used as a hands-on JavaScript practice workspace for beginners.
+- Exercises are organized chapter-wise for steady progression from fundamentals to loops, switches, and interview-style coding practice.
+- The files in this repo can be executed directly with Node.js from the terminal, especially in PowerShell, using quoted paths when a folder name contains special characters such as `&`.
