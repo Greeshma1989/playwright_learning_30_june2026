@@ -1,6 +1,6 @@
 # LearningPlaywright3X
 
-This repository is a beginner-friendly JavaScript learning workspace that contains practice files and examples organized by chapter. It focuses on JavaScript fundamentals such as syntax, identifiers, literals, operators, and basic coding concepts.
+This repository is a beginner-friendly JavaScript practice workspace that contains chapter-wise exercises and examples. It progresses from core fundamentals such as syntax, identifiers, literals, and operators to loops, switches, input handling, and interview-style coding practice.
 
 ## Repository structure
 
@@ -65,6 +65,13 @@ cmd /c "echo 15 | node \"Chapter_08_Userinputs\\31_fileinput.js\""
 ```powershell
 node Chapter_08_Userinputs/31_fileinput.js < input.txt
 ```
+
+## Quick start
+
+1. Open any chapter folder and run a JavaScript file with Node.js.
+2. Example:
+   - node Chapter_01_JS_Basics/01_HelloWorld.js
+3. If you are using PowerShell and the path contains special characters such as `&`, quote the path.
 
 ## Requirements
 
