@@ -5,9 +5,10 @@ let grades = scores.map(item_scope => item_scope >= 70
     console.log(grades); 
     
     // Output: [ 'Fail', 'Fail', 'Pass', 'Fail', 'Fail' ]
-    //map
+    //map  transform each element of the array into a new value based on a condition
 
-    let passing =scores.filter(item_scope => item_scope >= 60);
+    let passing =scores.filter(item_scope => item_scope 
+        >= 60);
     console.log(passing);
     // Output: [ 82, 91, 60, 73 ]
     //filter
